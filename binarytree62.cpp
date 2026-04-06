@@ -34,37 +34,37 @@ node* buildTree(node* root)
 }
 
 
-// void levelordertraversal( node* root){
-//      queue<node*>q;
-//      q.push(root);
-//      q.push(NULL);
-//      while( !q.empty()){
-//          node* temp=q.front();
-//          cout<<temp->data<<" ";
-//          q.pop();
+void levelordertraversal( node* root){
+     queue<node*>q;
+     q.push(root);
+     q.push(NULL);
+     while( !q.empty()){
+         node* temp=q.front();
+         cout<<temp->data<<" ";
+         q.pop();
 
-//          if (temp->left)
-//          {
-//             q.push(temp->left);
+         if (temp->left)
+         { 
+            q.push(temp->left);
 
-//             /* code */
-//          }
-//          if (temp-> right)
-//          {
-//             q.push(temp->right);
+            /* code */
+         }
+         if (temp-> right)
+         {
+            q.push(temp->right);
 
-//             /* code */
-//          }
+            /* code */
+         }
          
          
-//      }
+     }
 
-// }
+}
 
 int main()
 {
     node *root = NULL;
     root = buildTree(root);
     //  1,3,7,-1,-1,11,-1,-1,5,17,-1,-1,-1
-    levelordertraversal( root);
+    levelordertraversal( root); 
 }
